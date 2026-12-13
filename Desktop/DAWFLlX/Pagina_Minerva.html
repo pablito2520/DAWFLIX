@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DawFlix</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <!-- ======= Minerva: menú + Inicio  ======= -->
+<header>
+  <a class="logo" href="#inicio">DAWFLIX</a>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#tendencias">Tendencias</a>
+    <a href="#series">Series</a>
+    <a href="#peliculas">Películas</a>
+  </nav>
+</header>
+
+<main class="pagina" id="inicio">
+  <section class="hero">
+    <article class="slide" style="animation-delay:0s">
+      <img alt="Origen">
+      <div class="texto">
+        <h1>Origen</h1>
+        <p>Un ladrón especializado en robar secretos a través de los sueños recibe un último encargo: plantar una idea en la mente de un objetivo.</p>
+        <a class="boton" href="https://www.youtube.com/watch?v=8hP9D6kZseM" target="_blank" rel="noopener">Ver tráiler</a>
+      </div>
+    </article>
+    <article class="slide" style="animation-delay:6s">
+      <img alt="Interstellar">
+      <div class="texto">
+        <h1>Interstellar</h1>
+        <p>Con la Tierra al borde del colapso, un grupo de astronautas cruza un agujero de gusano en busca de un nuevo hogar para la humanidad.</p>
+        <a class="boton" href="https://www.youtube.com/results?search_query=Interstellar%20tr%C3%A1iler%20oficial" target="_blank" rel="noopener">Ver tráiler</a>
+      </div>
+    </article>
+    <article class="slide" style="animation-delay:12s">
+      <img alt="El Caballero Oscuro">
+      <div class="texto">
+        <h1>El Caballero Oscuro</h1>
+        <p>Batman se enfrenta al Joker, un criminal sin reglas que quiere llevar Gotham al caos.</p>
+        <a class="boton" href="https://www.youtube.com/results?search_query=El%20Caballero%20Oscuro%20tr%C3%A1iler%20oficial" target="_blank" rel="noopener">Ver tráiler</a>
+      </div>
+    </article>
+    <article class="slide" style="animation-delay:18s">
+      <img alt="Matrix">
+      <div class="texto">
+        <h1>Matrix</h1>
+        <p>Un programador descubre que su realidad es una simulación y se une a la resistencia contra las máquinas.</p>
+        <a class="boton" href="https://www.youtube.com/results?search_query=Matrix%20tr%C3%A1iler%20oficial" target="_blank" rel="noopener">Ver tráiler</a>
+      </div>
+    </article>
+  </section>
+  <section class="fila">
+    <h2>Recomendadas para ti</h2>
+    <div class="carril">
+      <label class="tarjeta" for="m1"><img src="imagenes/Interstellar.jpg" alt="Interstellar"><span>Interstellar</span></label>
+      <input type="checkbox" class="abrir" id="m1">
+      <div class="modal">
+        <label class="fondo" for="m1"></label>
+        <div class="ficha">
+          <h3>Interstellar</h3>
+          <p>Con la Tierra al borde del colapso, un grupo de astronautas cruza un agujero de gusano en busca de un nuevo hogar para la humanidad.</p>
+          <a class="boton" href="https://www.youtube.com/results?search_query=Interstellar%20tr%C3%A1iler%20oficial" target="_blank" rel="noopener">Ver tráiler</a>
+          <label class="boton sec" for="m1">Cerrar</label>
+        </div>
+      </div>
+      <label class="tarjeta" for="m2"><img src="imagenes/parasitos.jpg" alt="Parásitos"><span>Parásitos</span></label>
+      <input type="checkbox" class="abrir" id="m2">
+      <div class="modal">
+        <label class="fondo" for="m2"></label>
+        <div class="ficha">
+          <h3>Parásitos</h3>
+          <p>Una familia sin recursos se infiltra poco a poco en la casa de una familia adinerada, con consecuencias que nadie espera.</p>
+          <a class="boton" href="https://www.youtube.com/results?search_query=Par%C3%A1sitos%20tr%C3%A1iler%20oficial" target="_blank" rel="noopener">Ver tráiler</a>
+          <label class="boton sec" for="m2">Cerrar</label>
+        </div>
+      </div>
+      <label class="tarjeta" for="m3"><img src="imagenes/La La Land.png" alt="La La Land"><span>La La Land</span></label>
+      <input type="checkbox" class="abrir" id="m3">
+      <div class="modal">
+        <label class="fondo" for="m3"></label>
+        <div class="ficha">
+          <h3>La La Land</h3>
+          <p>Una actriz aspirante y un pianista de jazz se enamoran en Los Ángeles mientras persiguen sus sueños.</p>
+          <a class="boton" href="https://www.youtube.com/results?search_query=La%20La%20Land%20tr%C3%A1iler%20oficial" target="_blank" rel="noopener">Ver tráiler</a>
+          <label class="boton sec" for="m3">Cerrar</label>
+        </div>
+      </div>
+      <label class="tarjeta" for="m4"><img src="imagenes/joker.jpg" alt="Joker"><span>Joker</span></label>
+      <input type="checkbox" class="abrir" id="m4">
+      <div class="modal">
+        <label class="fondo" for="m4"></label>
+        <div class="ficha">
+          <h3>Joker</h3>
+          <p>Un cómico fracasado y marginado se hunde en la locura y acaba convertido en símbolo del caos en Gotham.</p>
+          <a class="boton" href="https://www.youtube.com/results?search_query=Joker%20tr%C3%A1iler%20oficial" target="_blank" rel="noopener">Ver tráiler</a>
+          <label class="boton sec" for="m4">Cerrar</label>
+        </div>
+      </div>
+      <label class="tarjeta" for="m5"><img src="imagenes/whiplash.jpg" alt="Whiplash"><span>Whiplash</span></label>
+      <input type="checkbox" class="abrir" id="m5">
+      <div class="modal">
+        <label class="fondo" for="m5"></label>
+        <div class="ficha">
+          <h3>Whiplash</h3>
+          <p>Un joven baterista de jazz choca con un profesor despiadado que lo empuja hasta el límite.</p>
+          <a class="boton" href="https://www.youtube.com/results?search_query=Whiplash%20tr%C3%A1iler%20oficial" target="_blank" rel="noopener">Ver tráiler</a>
+          <label class="boton sec" for="m5">Cerrar</label>
+        </div>
+      </div>
+      <label class="tarjeta" for="m6"><img src="imagenes/her.jpg" alt="Her"><span>Her</span></label>
+      <input type="checkbox" class="abrir" id="m6">
+      <div class="modal">
+        <label class="fondo" for="m6"></label>
+        <div class="ficha">
+          <h3>Her</h3>
+          <p>Un hombre solitario desarrolla una relación con el sistema operativo de su ordenador, que tiene voz y personalidad propias.</p>
+          <a class="boton" href="https://www.youtube.com/results?search_query=Her%20tr%C3%A1iler%20oficial" target="_blank" rel="noopener">Ver tráiler</a>
+          <label class="boton sec" for="m6">Cerrar</label>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>
